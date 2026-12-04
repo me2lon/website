@@ -39,7 +39,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 7px; }
 .brand-dot { color: #a79b38; }
 main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
 .hero { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 6%; padding: 73px 0 87px; }
-.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 28px; font-size: 10px; font-weight: 500; letter-spacing: 1.8px; line-height: 1.6; }
+.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 28px; font-size: clamp(14px, 1.35vw, 18px); font-weight: 600; letter-spacing: .075em; line-height: 1.4; text-wrap: balance; }
 .small-line { display: inline-block; width: 23px; height: 2px; background: #b5aa53; flex-shrink: 0; }
 h1 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(64px, 6.75vw, 96px); font-weight: 400; letter-spacing: -5px; line-height: 1.04; }
 .proof { position: relative; display: inline-block; font-style: italic; }
@@ -56,8 +56,6 @@ h1 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp
 .figure-corner { position: absolute; width: 16px; height: 16px; border-color: #d7dbcd; border-style: solid; }
 .top-left { left: 0; top: 0; border-width: 1px 0 0 1px; }
 .bottom-right { bottom: 0; right: 0; border-width: 0 1px 1px 0; }
-figcaption { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 25px; color: var(--muted); font-size: 11px; letter-spacing: .2px; }
-figcaption > span { font-family: Georgia, serif; font-size: 19px; color: #9a9257; }
 .footer { padding: 29px 0; text-align: center; color: var(--muted); font-size: 11px; line-height: 1.5; }
 .skip-link { position: fixed; top: -100px; left: 20px; z-index: 5; background: var(--paper); padding: 15px; }
 .skip-link:focus { top: 15px; }
@@ -70,7 +68,6 @@ figcaption > span { font-family: Georgia, serif; font-size: 19px; color: #9a9257
   .page { padding: 0 6%; }
   .hero { gap: 3%; padding: 70px 0; }
   h1 { font-size: 70px; letter-spacing: -3.8px; }
-  .eyebrow { font-size: 9px; letter-spacing: 1.1px; gap: 8px; }
   .description { font-size: 14px; }
   .desktop-break { display: none; }
   .illustration { width: min(100%, 350px); }
@@ -81,12 +78,11 @@ figcaption > span { font-family: Georgia, serif; font-size: 19px; color: #9a9257
   .header { padding: 26px 0; }
   .wordmark { font-size: 23px; }
   .hero { grid-template-columns: 1fr; padding: 53px 0 42px; gap: 43px; }
-  .eyebrow { margin-bottom: 24px; font-size: 8px; letter-spacing: 1.3px; }
+  .eyebrow { margin-bottom: 24px; }
   h1 { font-size: clamp(62px, 15vw, 85px); letter-spacing: -3px; }
   .description { font-size: 15px; max-width: 340px; margin-top: 28px; }
   .contact-link { font-size: 13px; gap: 45px; }
   .illustration { width: min(100%, 290px); margin: 0; }
-  figcaption { margin-top: 16px; font-size: 10px; }
   .footer { font-size: 10px; padding: 24px 0; }
 }
 
@@ -108,7 +104,7 @@ figcaption > span { font-family: Georgia, serif; font-size: 19px; color: #9a9257
           <div class="intro">
             <p class="eyebrow"><span class="small-line" aria-hidden="true"></span> FORMAL VERIFICATION FOR AI GENERATED CODE</p>
             <h1 id="headline">Software.<br />With <span class="proof">proof<svg viewBox="0 0 260 17" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 Q120 1 254 8" /></svg></span>.</h1>
-            <p class="description">We help teams prove that their AI-generated code<br class="desktop-break" /> satisfies specific requirements.</p>
+            <p class="description">We help teams prove that their AI-generated code<br class="desktop-break" /> satisfies security and business requirements.</p>
             <a class="contact-link" href="https://x.com/ME2LONtech">Message us on X <span aria-hidden="true">↗</span></a>
           </div>
 
@@ -118,7 +114,6 @@ figcaption > span { font-family: Georgia, serif; font-size: 19px; color: #9a9257
               <span class="figure-corner bottom-right" aria-hidden="true"></span>
               <img src="logo.png" width="1121" height="944" alt="ME2LON logo: a melon half joined to a mathematical sphere, with phi and gamma notation." fetchpriority="high" />
             </div>
-            <figcaption><span aria-hidden="true">φ</span> A little curiosity. A lot of rigor.</figcaption>
           </figure>
         </section>
 
@@ -126,6 +121,8 @@ figcaption > span { font-family: Georgia, serif; font-size: 19px; color: #9a9257
 
       <footer class="footer">
         <span>© <span id="year">2026</span> ME2LON</span>
+        <span aria-hidden="true"> · </span>
+        <span>San Francisco</span>
       </footer>
     </div>
     <script>
